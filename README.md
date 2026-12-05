@@ -5,4 +5,4 @@
 
 Here are some ideas to get you started:
 
- <img align="right" alt="Coding" width="400" src="file:///Users/fpeiscool/Downloads/sergt_%20pepper%20beatles%20desktop%20wallpaper.jpeg">
+ <img align="right" alt="Coding" width="400" src="file://sergt_%20pepper%20beatles%20desktop%20wallpaper.jpeg">
