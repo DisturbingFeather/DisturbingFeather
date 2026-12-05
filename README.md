@@ -1,8 +1,1 @@
-## Hi there 👋
-
-<!--
-**DisturbingFeather/DisturbingFeather** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
- <img align="right" alt="Coding" width="400" src="file://sergt_%20pepper%20beatles%20desktop%20wallpaper.jpeg">
+<img align="right" alt="The Beatles" width="400" src="https://www.postery.com/__media-service/img/product/813/4232-the-beatles-film-1.jpg">
